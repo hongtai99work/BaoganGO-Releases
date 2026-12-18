@@ -1,25 +1,27 @@
-# 爆肝GO 桌面版｜流亡黯道 2 繁體中文攻略
+# 爆肝GO V12.1 ｜ 桌面網站連動
 
-**V12.0 ｜ 2026-12-18（台灣） ｜ 對應台服 POE2 1.0.0c**
+**更新日期 2026-12-18（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
-非官方 Windows 64 位元桌面攻略。免登入 GitHub、免安裝 GitHub CLI。使用 Microsoft Edge WebView2，不需自行開啟瀏覽器分頁或主控台。
+Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
-## 開始使用
+## 首頁三個連動入口
 
-1. 首次使用請選 Setup.exe，安裝後開啟「爆肝GO」桌面捷徑。免安裝版請完整解壓 Local.zip，執行 BaoganGO.exe。需要 .NET Framework 4.8 及 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
-2. 設定流派、懸浮攻略、物品讀取、截圖及自動更新。最小化會縮到系統匣，點通知區圖示還原，右鍵可切換懸浮攻略、開啟手冊及結束。
-3. 從 V11.9 升級前請在舊版「啟動選擇」記住角色。重開一次原捷徑進行升級，第一次仍會經過舊版主控台。若舊捷徑未切換，執行新版安裝程式。
-4. 確認一次性轉移時，原瀏覽器會開啟本機交接頁。可略過，日後從桌面版按「轉移舊資料」。舊角色快照、進度與偏好自動交接，不刪原資料。瀏覽器帳號、Cookie、篩選檔及遊戲紀錄權限不轉移。使用另一個瀏覽器設定檔時請使用「複製轉移連結」。
-5. 安裝版獨立儲存在 %LOCALAPPDATA%\BaoganGO\profile115。回復舊版時沿用舊瀏覽器的資料，並不反向同步。詳見手冊第 11 至 12 頁。
+- **PoE2DB 角色**　請自行在原站登入、選擇角色並打開有 PoB 匯出碼的頁面。確認裝備後，按「記住目前角色與檔案連動」保存快照。
+- **天梯流派**　讀取目前已載入的前 40 筆玩家連結，點進單一角色後讀取可見的 PoB 匯出碼。最近 12 份樣本可在連動紀錄查看。女術者 1.0 支援既有的流派試算。
+- **台服市集**　登入並搜尋裝備後，從已顯示的結果辨識基底、詞綴和價格，依聯盟保存 24 小時。價格為掛單參考，非成交價。無法確認的項目會略過。實際帳號、驗證流程與網站改版可能影響匯入，必要時可貼上搜尋結果。
 
-## 安全
+WebView2 站點使用獨立設定檔。請確認網址並自行完成登入或真人驗證。可取消「自動匯入」。不要提供密碼、驗證碼或 Cookie。程式不下單、不密語、不代為操作帳號。共用電腦請從原站登出。
 
-桌面程式與安裝檔使用免費 Authenticode 自簽憑證，Windows 未預設信任。請勿停用防毒或安裝信任根。請核對發行憑證指紋（SHA-1 識別碼）843376E22467DF176F9599450A7AE456E3320C0A 與檔案 SHA-256。更新清單與校驗碼使用 RSA-3072 及 SHA-256 簽章。
+## 升級與儲存
+
+從 12.0 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 14 頁。
+
+桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
 ## 來源與限制
 
-遊戲為 Grinding Gear Games 開發。圖鑑、章節與角色參考 [PoE2DB](https://poe2db.tw/tw/)、[台服天梯](https://pathofexile2.tw/ladder/)、[poe.ninja 國際榜](https://poe.ninja/poe2/builds/conquerorsofwraeclast) 及玩家公開配置。傷害與生存使用 [Path of Building Community PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.26.0) 試算。攻略與 PoB 資料基準為 1.0.0，未逐項重算 1.0.0c 修補。圖片索引、原作者與快照時間見首頁和手冊。WebView2 元件與授權由 Microsoft 提供。
+遊戲由 Grinding Gear Games 開發。資料來源包括 [PoE2DB](https://poe2db.tw/tw/account)、[台服天梯](https://pathofexile2.tw/ladder/)、[台服市集](https://pathofexile.tw/trade2)、[poe.ninja 國際榜](https://poe.ninja/poe2/builds/conquerorsofwraeclast) 與玩家公開配置。傷害與生存使用 [Path of Building Community PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.26.0) 試算。內建資料基準為 1.0.0，未逐項重算 1.0.0c 修補。作者與出處見首頁及手冊。WebView2 元件與授權由 Microsoft 提供。
 
-此公開庫只提供成品及說明，原始碼壓縮檔只含說明。
+此公開庫僅提供發行成品與說明，開發庫保持私人。
