@@ -1,10 +1,18 @@
-# 爆肝GO V12.3 ｜ 一鍵健檢
+# 爆肝GO V12.4 ｜ 一鍵健檢
 
-**更新日期 2026-12-18（台灣） ｜ 對應台服 POE2 1.0.0c**
+**更新日期 2026-12-19（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## Steam 登入
+
+網站連動視窗可按「台服 Steam 登入」，請核對官方網域，親自完成 Steam 驗證。回到台服後開啟市集。PoE2DB 與 poe.ninja 如需授權，請分別從各站登入，依原站提示選擇 Steam。台服與國際服的角色及登入狀態可能不同。程式不代填密碼，不讀取登入欄位。
+
+## 一鍵市集搜尋與自動比價
+
+按「一鍵健檢」後選擇「帶入市集搜尋」。在原站自行登入並核對聯盟及篩選條件。網址帶入仍待台服登入驗收，未套用可複製條件。只讀取畫面可辨識的掛單。每混沌石的秒傷與生存相對改善率相加，列出最多三個合格單件替代選項，整套另依低預算採購順序。換裝後重新同步再看下一件。
 
 ## 自動選技與智慧找裝
 
@@ -24,7 +32,7 @@ WebView2 站點使用獨立設定檔。請確認網址並自行完成登入或�
 
 ## 升級與儲存
 
-從 12.2 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 15 頁。
+從 12.3 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 15 頁。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
