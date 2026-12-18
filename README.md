@@ -1,10 +1,14 @@
-# 爆肝GO V12.1 ｜ 桌面網站連動
+# 爆肝GO V12.2 ｜ 一鍵健檢
 
 **更新日期 2026-12-18（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 首頁一鍵健檢
+
+選擇流派後按「一鍵健檢」。沒有角色時請先在 PoE2DB 選角。同步後沿用目前快照，開啟天梯玩家及市集搜尋結果可自動重算。天賦與技能依攻略推薦，天梯比對已保存的同職共同技能樣本。請在終局採購設定預算並確認聯盟。PoB 最多比較 1,200 組，限已載入的有效掛單，未涵蓋全市場。面板結果仍須實戰驗收。詳見手冊第 15 頁。
 
 ## 首頁三個連動入口
 
@@ -16,7 +20,7 @@ WebView2 站點使用獨立設定檔。請確認網址並自行完成登入或�
 
 ## 升級與儲存
 
-從 12.0 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 14 頁。
+從 12.1 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 15 頁。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
