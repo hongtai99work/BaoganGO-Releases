@@ -1,4 +1,4 @@
-# 爆肝GO V13.4 ｜ 遊戲路徑與自動連動
+# 爆肝GO V13.5 ｜ 實機連動檢查與掉落語音
 
 **更新日期 2026-12-19（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 簡明首頁
+
+展開連動檢查，重新核對路徑、紀錄、本人同步、掉落檔、音效、懸浮視窗與單鍵分析。支援台服區域生成、目前等級與死亡格式。Ctrl+C 僅比較候選，遊戲內穿戴後再同步。指定資料夾後可自動安裝雅婷、涵涵或智威語音，請到遊戲選項重載。
 
 門徒蟲群同步後從「配點方案」選擇並記住路線。已點分支會佔用總點數。桌面版改用 Windows 選擇遊戲 logs 下的 Client.txt，選擇一次即可記住。首頁進入遊戲紀錄及篩選器確認自動找到的路徑。遊玩中依升級、換區及定期核對角色，換裝無法從紀錄直接判定。
 
@@ -26,7 +28,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 13.3 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 13.4 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
