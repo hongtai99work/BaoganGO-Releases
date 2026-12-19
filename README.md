@@ -1,10 +1,14 @@
-# 爆肝GO V12.7 ｜ 自動同步與完整天賦樹
+# 爆肝GO V12.8 ｜ 女術者簡明拓荒
 
 **更新日期 2026-12-19（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 簡明首頁
+
+先選流派與等級，再按順序看任務、技能串法、天賦和換裝。第一章從獵場進弗雷索恩，清三座小祭壇，啟動大祭壇擊敗迷霧之王，右鍵使用寶石花顱骨才會取得等級 4 精魂寶石。裝備中心先比較單件，採購與製作另行展開。舊工具請按「進階工具」。白裝模型僅供比較，觸發與續航須實測。
 
 ## 首次連線
 
@@ -14,7 +18,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 12.6.2 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 15 頁。
+從 12.7 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。11.9 舊瀏覽器資料需要原瀏覽器一次性交接。詳見手冊第 11 至 15 頁。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
