@@ -1,12 +1,14 @@
-# 爆肝GO V14.6 ｜ 全樹配點與懸浮方向導航
+# 爆肝GO V14.7 ｜ 雙召喚逐級成形與昇華導航
 
-**更新日期 2026-12-20（台灣） ｜ 對應台服 POE2 1.0.0c**
+**更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+首次昇華選瓦拉什塔門徒。第一點納維拉的巨靈之幣，第二點納維拉的分裂。號令不計入自動傷害。流派攻略可展開逐級成形試算查看章節、獎勵、昇華、精魂及換裝假設。請以遊戲內實際已取得項目為準。
 
 懸浮窗預設底部置中。拖曳右下角或按＋／－調寬度，窄時直排。門徒雙召喚可選最快、最少洗點或最低成本。從共用樹找候選並分段試算，懸浮窗顯示退點及配點方向，未窮舉所有組合，實際費用請看遊戲確認畫面。
 
@@ -46,7 +48,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 14.5 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 14.6 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
