@@ -1,4 +1,4 @@
-# 爆肝GO V14.1 ｜ 角色行動指南
+# 爆肝GO V14.2 ｜ 角色實算與市集比價
 
 **更新日期 2026-12-20（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+換裝試算可直接進入輔助替換，主力技能與召喚保留沿用角色計算。採購可帶入本機聯盟掛單，章節抗性門檻可自行調整。連動檢查的報告有配點、比較及掛單統計，遊戲內 Ctrl+C 與重播分開記錄。
 
 1. **我的角色**　核對任務與昇華。按下一顆天賦定位節點，技能和裝備卡片直接帶到試算。
 2. **流派攻略**　調整路線、查看天賦與寶石，轉型前做實戰驗收。
@@ -38,7 +40,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 14.0 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 14.1 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
