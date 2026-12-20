@@ -1,4 +1,4 @@
-# 爆肝GO V14.4 ｜ 拓荒自用裝備助理
+# 爆肝GO V14.5 ｜ 雙召喚天賦比較與自適應懸浮窗
 
 **更新日期 2026-12-20（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+懸浮窗預設底部置中。拖曳右下角或按＋／－調寬度，窄時直排。門徒雙召喚可選最快、最少洗點或最低成本。只比較指定召喚核心的最短路及保守退點組合，實際費用請看遊戲確認畫面。
 
 遊戲內指向裝備按 Ctrl+C，懸浮窗優先顯示單件去留與下一件目標。雙召喚路線會從實際已點位置搜尋鄰近召喚核心。退點前請展開逐步改道，依照 PoB 驗證順序操作。
 
@@ -44,7 +46,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 14.3 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 14.4 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
