@@ -1,10 +1,14 @@
-# 爆肝GO V16.1 ｜ 全身配裝實算與顯示大小調整
+# 爆肝GO V16.2 ｜ 全職業魔力續航最佳化
 
 **更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 主技續航
+
+首頁展開「全身自撿清單」核對主技每秒缺口、效率輔助與自撿詞綴。續航方案沿用整套參考組，標的是該部位最終數值。角色同步後以本人 PoB 與 Ctrl+C 比較為準。只比較主技連用，不保證觸發、額外技能或特殊地圖也能維持。未達標先降頻或用藥劑。
 
 ## 依進度使用五大頁面
 
@@ -72,7 +76,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 16.0 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 16.1 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
