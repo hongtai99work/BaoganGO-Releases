@@ -1,4 +1,4 @@
-# 爆肝GO V15.3 ｜ 核心天賦與終局逐級驗收
+# 爆肝GO V15.4 ｜ 終局轉型與零交易替代方案
 
 **更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+新增十條路線的終局轉型預覽。原流派成績與替代方案分列。
 
 新增核心天賦路線與 80～89 級專項。先看同一方案能否持續達標，再決定是否轉型。
 
