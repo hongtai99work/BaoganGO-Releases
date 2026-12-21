@@ -1,10 +1,14 @@
-# 爆肝GO V16.2 ｜ 全職業魔力續航最佳化
+# 爆肝GO V16.3 ｜ 全職業魔力循環與跨螢幕懸浮窗
 
 **更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 循環驗收與跨螢幕拖曳
+
+拖曳標題或攻略文字可移到副螢幕。穿透時先用 Ctrl+Alt+F8 解除。首頁展開全身自撿清單，對照主技、觸發、爆發魔力需求和地圖條件。幻影頻率採連續使用上界估算。回魔八折是額外假設，無法回魔地圖請避開。僅供比較，未驗證實機免藥。
 
 ## 主技續航
 
@@ -76,7 +80,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 16.1 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 16.2 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
