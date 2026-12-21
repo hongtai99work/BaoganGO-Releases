@@ -1,4 +1,4 @@
-# 爆肝GO V16.0 ｜ 全職業智慧自撿裝備助理
+# 爆肝GO V16.1 ｜ 全身配裝實算與顯示大小調整
 
 **更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+主視窗可自動調整或選 85%～150%。懸浮窗用「字＋」「字－」另調，設定保存在本機。首頁「全身自撿清單」可查看各級單件門檻、固定詞綴及替換次序。以各流派參考角色測量單件，不可將各件下限相加當成全套最低配。同步後核對本人缺口，複製候選再用本機 PoB 試穿。整套建議與單件下限分開，續航不足時請保留回魔裝。
 
 首頁按「裝備優先順序」，看全身基底、建議初篩下限和缺口。對相近的已鑑定稀有裝按 Ctrl+C，以本人 PoB 比較。懸浮提示依序顯示部位。未確認終局時保留自用判斷，確認終局後才評估交易及加工。數值為參考，並非保證掉落或最低成形線。
 
@@ -70,7 +72,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 15.9 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 16.0 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
@@ -79,3 +81,4 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 遊戲由 Grinding Gear Games 開發。資料來源包括 [PoE2DB](https://poe2db.tw/tw/account)、[台服天梯](https://pathofexile2.tw/ladder/)、[台服市集](https://pathofexile.tw/trade2)、[poe.ninja 國際榜](https://poe.ninja/poe2/builds/conquerorsofwraeclast) 與玩家公開配置。傷害與生存使用 [Path of Building Community PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases/tag/v0.26.0) 試算。內建資料基準為 1.0.0，未逐項重算 1.0.0c 修補。作者與出處見設定與連動及手冊。WebView2 元件與授權由 Microsoft 提供。
 
 此公開庫僅提供發行成品與說明，開發庫保持私人。
+
