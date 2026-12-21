@@ -1,4 +1,4 @@
-# 爆肝GO V15.1 ｜ 終局生存與觸發傷害比較
+# 爆肝GO V15.2 ｜ 公開角色與終局自撿對照
 
 **更新日期 2026-12-21（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,8 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 依進度使用五大頁面
+
+66～100 級可查看公開角色對照，按流派切換自撿裝、配點與連線。公開快照與自撿模型分開，仍需遊戲內試跑。
 
 首頁提示列 → 18 流派比較。切換等級查看主動與觸發合計、承傷、精魂、配點次序及自撿目標。模型用六成輸出估計清怪壓力，沒有實測掉落、地圖及通關時間。起測時仍請保留手動補傷。
 
