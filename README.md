@@ -1,10 +1,14 @@
-# 爆肝GO V18.2.1 ｜ 玩家流派還原
+# 爆肝GO V18.3 ｜ 玩家流派還原
 
 **更新日期 2026-12-22（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 新手換裝指引
+
+先同步角色，依首頁提示撿裝。百級研究可按「查百級替代方案」，查看 90 份公開快照的補救測試。維持單技輸出、承傷、生命加護盾及元素抗性，檢查精魂與主技回魔。未驗證完整循環或成交價格。
 
 ## 平民單件比較
 
