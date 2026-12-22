@@ -1,10 +1,14 @@
-# 爆肝GO V16.4 ｜ 低換裝續航與觸發核對
+# 爆肝GO V16.5 ｜ 八折續航與任務導航
 
 **更新日期 2026-12-22（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 八折續航與任務導航
+
+174 組中有 99 組在回魔八折下減件，另 75 組只有放慢出手的備案。初期效率輔助須先取得。門徒路線標出過路目標及各次昇華，章節導航區分區域紀錄與同步確認的獎勵。
 
 ## 少換裝備怎麼選
 
@@ -84,7 +88,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 16.3 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 16.4 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
