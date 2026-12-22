@@ -1,10 +1,14 @@
-# 爆肝GO V16.9 ｜ 十字弓、幻影與順刷條件
+# 爆肝GO V17.0 ｜ 章節自撿與三種敵人試算
 
 **更新日期 2026-12-22（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 章節自撿與三種敵人
+
+選流派與等級 → 展開首頁參考裝 → 確認物等和詞綴 → 同步現裝 → Ctrl+C 試穿。針對前版 1,452 組缺口，依照基底、需求與詞綴池重新測試。稀有怪與標準首領使用不同設定及自訂傷害門檻，非實戰通關紀錄。未驗證的組合請保留補傷。
 
 ## 普通怪驗收
 
@@ -104,7 +108,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 升級與儲存
 
-從 16.8 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
+從 16.9 保持自動更新並重開即可，沿用原本的桌面資料。安裝版資料位於 %LOCALAPPDATA%\BaoganGO\profile115。操作順序見隨附手冊。
 
 桌面程式與安裝檔使用 Authenticode 自簽憑證，Windows 不預設信任。請核對發行憑證指紋 843376E22467DF176F9599450A7AE456E3320C0A 及檔案 SHA-256，勿停用防毒或安裝信任根。更新清單與校驗碼使用 RSA-3072、SHA-256 簽章。
 
