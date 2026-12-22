@@ -1,10 +1,14 @@
-# 爆肝GO V18.4 ｜ 新手與進階模式
+# 爆肝GO V18.5 ｜ 新手連動驗收
 
 **更新日期 2026-12-22（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 連線與更新
+
+新手首頁可重新同步，區分儲存的角色與本次同步。匿名查詢受限時，自動改查公開發行頁並核對簽章。修正更新視窗的執行緒清理。
 
 ## 新手與進階模式
 
