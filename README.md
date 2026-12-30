@@ -1,10 +1,14 @@
-# 爆肝GO V19.3 ｜ 遊戲規劃檔轉換
+# 爆肝GO V19.4 ｜ 裝備與精魂覆核
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 裝備與精魂覆核
+
+展開「匯入遊戲規劃檔」，比較傳奇低中高數值，核對寶石、精魂及屬性。國際傳奇行情僅供參考，不含稀有裝與珠寶，無法代表台服整套成交價。資料來源為 PoE2DB、Path of Building Community、poe.ninja 和原作者。
 
 ## 匯入遊戲規劃檔
 
