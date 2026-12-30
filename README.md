@@ -1,10 +1,14 @@
-# 爆肝GO V19.2 ｜ 召喚、觸發與珠寶試算
+# 爆肝GO V19.3 ｜ 遊戲規劃檔轉換
 
-**更新日期 2026-12-30（台灣） ｜ 對應台服 POE2 1.0.0c**
+**更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 匯入遊戲規劃檔
+
+首頁找裝方向選路線，展開「匯入遊戲規劃檔」。可選擇公開攻略提供的 .build 檔。缺裝備或寶石等級時只作規劃參考，不列入畢業排名。參照 [官方格式](https://www.pathofexile.com/developer/docs/game)。
 
 ## 召喚、觸發與珠寶
 
