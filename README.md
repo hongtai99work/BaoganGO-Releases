@@ -1,10 +1,14 @@
-# 爆肝GO V19.0 ｜ 特殊詞綴與作者配置匯入
+# 爆肝GO V19.1 ｜ 精魂與武器組診斷
 
 **更新日期 2026-12-30（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 精魂診斷
+
+在找裝方向展開精魂與武器組，核對啟用技能、珠寶未解析行和屬性缺口。任務及停用技能情境僅供比較。
 
 ## 條件與來源
 
