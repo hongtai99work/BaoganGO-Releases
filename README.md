@@ -1,10 +1,14 @@
-# 爆肝GO V18.9 ｜ 常駐試穿與流派核對
+# 爆肝GO V19.0 ｜ 特殊詞綴與作者配置匯入
 
 **更新日期 2026-12-30（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 條件與來源
+
+首頁「找裝方向」可一鍵查詢公開攻略。使用隔離 WebView2，不需要提供密碼。只有職業、版本和候選技能符合才列入比較。公開碼不保證是最終版本。特殊效果逐行判讀，情境值不直接累加到 PoB。
 
 ## 本機試穿
 
