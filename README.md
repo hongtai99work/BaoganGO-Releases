@@ -1,10 +1,14 @@
-# 爆肝GO V19.1 ｜ 精魂與武器組診斷
+# 爆肝GO V19.2 ｜ 召喚、觸發與珠寶試算
 
 **更新日期 2026-12-30（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 召喚、觸發與珠寶
+
+首頁找裝方向展開「召喚、觸發與珠寶」。每組技能分開顯示。親和試算參考 [PoE2DB 親和表](https://poe2db.tw/us/Pale_Sovereigns_Demand)，實際觸發取決於遊戲內條件。舊版本匯出與未配對資料不列入畢業排名。
 
 ## 精魂診斷
 
