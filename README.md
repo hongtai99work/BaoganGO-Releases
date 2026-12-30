@@ -1,10 +1,14 @@
-# 爆肝GO V18.6 ｜ 遊戲自動偵測
+# 爆肝GO V18.7 ｜ 裝備留用與流派比對
 
 **更新日期 2026-12-30（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 物品初篩
+
+新手首頁展開「找裝方向」，可從 10 職業 36 條參考路線選取一條。對單件裝備按 Ctrl+C 比對自用與跨流派用途。參考路線僅影響初篩，不替換角色或 PoB 配置。實際掉落請先核對物品。
 
 ## 遊戲連動
 
@@ -166,3 +170,8 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 此公開庫僅提供發行成品與說明，開發庫保持私人。
 
+
+
+### 研究來源
+
+[太刀遊戲社 · 裝備判斷](https://www.youtube.com/watch?v=ciYkGIV5nj8) · [老E遊戲手記 · 十職業流派](https://www.youtube.com/watch?v=gyp9Y-tnt_o) · [流亡2編年史](https://poe2db.tw/tw/Modifiers)。使用公開說明及章節，匹配條件為本工具推估。
