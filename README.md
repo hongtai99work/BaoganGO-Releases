@@ -1,10 +1,14 @@
-# 爆肝GO V20.5 ｜ 角色技能與快捷列自動對應
+# 爆肝GO V20.6 ｜ 角色技能與配置最佳化
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 角色技能與配置最佳化
+
+同步後看首頁技能卡和懸浮窗。展開技能試算可比較手動補傷與停手時的傷害和每秒魔力變化。數字受技能、敵人及施放頻率影響，不保證能停用補傷。
 
 ## 戰鬥錄影自動分析
 
