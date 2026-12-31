@@ -1,10 +1,14 @@
-# 爆肝GO V20.7 ｜ 全職業技能與輔助寶石試算
+# 爆肝GO V20.8 ｜ 獨立傷害與觸發循環驗證
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 獨立傷害核對
+
+選擇找裝方向，切換清怪或首領。侍從以獨立武器代理試算，地煉分開列出裂隙與末端，暗影幻象由單擊和事件頻率估算。缺件或未確認循環時請保留手動補傷。
 
 ## 36 條流派對照
 
