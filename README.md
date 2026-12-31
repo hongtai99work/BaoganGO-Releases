@@ -1,4 +1,4 @@
-# 爆肝GO V20.1 ｜ 戰鬥錄影自動分析
+# 爆肝GO V20.2 ｜ 免畫框戰鬥錄影分析
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -8,7 +8,9 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 戰鬥錄影自動分析
 
-在三區驗收選本機戰鬥錄影，框選血條與可選提示。檢查候選片段後帶入實測，對照 PoB。切換配置須重新驗收。遊戲畫面每次按 Ctrl+Alt+F7 只讀一張，懸浮避讓共用同張截圖。請參考 [GGG 第三方工具規範](https://www.pathofexile.com/developer/docs)，無法保證零風險。
+在三區驗收選本機戰鬥錄影，直接按掃描本片，自動尋找血條、技能列變化及死亡提示候選，必要時再手動畫框。檢查候選片段後帶入實測，對照 PoB。切換配置須重新驗收。遊戲畫面每次按 Ctrl+Alt+F7 只讀一張，懸浮避讓共用同張截圖。請參考 [GGG 第三方工具規範](https://www.pathofexile.com/developer/docs)，無法保證零風險。
+
+公開影片抽驗僅確認部分血條可定位。以每秒五次近似取樣，70 張有目標血條的畫面找出 65 張，另誤報 1 張。未取得可靠的擊殺或手動施放對照，不能用來決定取消補傷。測試參考 [台服武僧實況](https://www.youtube.com/watch?v=CqZ4DAtDBv4&t=1550s) 與 [台服召喚實戰](https://www.youtube.com/watch?v=yDDKdp1FIFU&t=70s)。
 
 ## 門徒蟲群三區驗收
 
@@ -231,3 +233,4 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 ### 研究來源
 
 [太刀遊戲社 · 裝備判斷](https://www.youtube.com/watch?v=ciYkGIV5nj8) · [老E遊戲手記 · 十職業流派](https://www.youtube.com/watch?v=gyp9Y-tnt_o) · [流亡2編年史](https://poe2db.tw/tw/Modifiers)。使用公開說明及章節，匹配條件為本工具推估。
+
