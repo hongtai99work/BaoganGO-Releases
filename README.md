@@ -1,10 +1,14 @@
-# 爆肝GO V19.5 ｜ 多來源傷害試算
+# 爆肝GO V19.6 ｜ 精魂方案與攻略來源
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 精魂方案與攻略來源
+
+首頁 → 找裝方向 → 選擇流派。10 組缺精魂案例可比較原案、關技能、換裝、天賦塗抹與輔助調整。先核對武器組、任務與屬性，再看秒傷、生存與回魔。試算不能保證實戰或台服成交價。
 
 ## 多來源傷害試算
 
