@@ -1,10 +1,14 @@
-# 爆肝GO V19.8 ｜ 角色診斷與下一步導航
+# 爆肝GO V19.9 ｜ 召喚編制與戰鬥狀態
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 召喚編制與戰鬥狀態
+
+門徒雙召喚同步後，展開首頁成形明細，核對武器組、啟用連線及精魂。匯出未載明人數時請按遊戲面板確認。PoB 估算上限不代表場上存活數。
 
 ## 角色診斷與下一步導航
 
