@@ -1,4 +1,4 @@
-# 爆肝GO V20.4 ｜ 本人錄影與快捷列校正
+# 爆肝GO V20.5 ｜ 角色技能與快捷列自動對應
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
@@ -7,6 +7,10 @@
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## 戰鬥錄影自動分析
+
+V20.5 使用已同步的技能組、PoB 的技能標記和 PoE2DB 圖示特徵，在本機比對八格。低信心、觸發衝突與共用圖示請回看確認。圖示變暗無法證明本人按鍵，未取得本人實戰影片。
+
+以 524 份原圖各測三種尺寸和壓縮組合，共 1,572 次，1,509 次正確，63 次保留未知，屬於同源圖示測試。骷髏狙擊手與毒氣箭號令共圖，納維拉的封凍缺獨立圖示，請核對。詳見 [骷髏狙擊手](https://poe2db.tw/tw/Skeletal_Sniper) 及 [納維拉的封凍](https://poe2db.tw/tw/Naviras_Fracturing)。
 
 V20.4 在本機掃描前抽樣快捷列。同步角色後，核對圖示位置及排列，可記住補傷格。配置不符重新確認。圖示復亮、血條消失及中央提示均為候選，須核實才能用於 PoB 三區校正。未取得本人實戰錄影。
 
