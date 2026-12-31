@@ -1,10 +1,14 @@
-# 爆肝GO V19.4 ｜ 裝備與精魂覆核
+# 爆肝GO V19.5 ｜ 多來源傷害試算
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 多來源傷害試算
+
+首頁 → 找裝方向 → 選擇流派 → 匯入遊戲規劃檔。可查看 PoB 主組、額外擊中、持續傷與技能頻率，調整命中與集火情境。23 條有可試算參考，13 條仍缺原作者當版配置。情境秒傷不是遊戲實測。
 
 ## 裝備與精魂覆核
 
