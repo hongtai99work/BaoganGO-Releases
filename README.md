@@ -1,10 +1,14 @@
-# 爆肝GO V20.6 ｜ 角色技能與配置最佳化
+# 爆肝GO V20.7 ｜ 全職業技能與輔助寶石試算
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 36 條流派對照
+
+在找裝方向選擇流派，查看清怪及首領的主技等級、輔助改動、精魂與淨回魔。作者檔、轉檔、玩家樣本與本人分列。資料不足時保留手動補傷。
 
 ## 角色技能與配置最佳化
 
