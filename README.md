@@ -1,10 +1,14 @@
-# 爆肝GO V20.0 ｜ 門徒蟲群三區驗收
+# 爆肝GO V20.1 ｜ 戰鬥錄影自動分析
 
 **更新日期 2026-12-31（台灣） ｜ 對應台服 POE2 1.0.0c**
 
 [下載最新正式版](https://github.com/hongtai99work/BaoganGO-Releases/releases/latest) · [台服版本公告](https://poe2db.tw/tw/Version_1.0.0C)
 
 Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitHub CLI。首次安裝選 Setup.exe，免安裝版請完整解壓 Local.zip 後執行 BaoganGO.exe。需要 .NET Framework 4.8 和 [WebView2 Evergreen Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+
+## 戰鬥錄影自動分析
+
+在三區驗收選本機戰鬥錄影，框選血條與可選提示。檢查候選片段後帶入實測，對照 PoB。切換配置須重新驗收。遊戲畫面每次按 Ctrl+Alt+F7 只讀一張，懸浮避讓共用同張截圖。請參考 [GGG 第三方工具規範](https://www.pathofexile.com/developer/docs)，無法保證零風險。
 
 ## 門徒蟲群三區驗收
 
@@ -100,7 +104,7 @@ Windows 64 位元非官方桌面攻略。更新免登入 GitHub，免安裝 GitH
 
 ## 前版自撿武器、配點及介面避讓
 
-重算 897 組缺口，256 組符合普通、稀有和首領模型，641 組未過。手動彗星要先移出觸發組，不代表免操作。辨識以畫面顏色與位置推測血球、魔力球、小地圖、任務、面板、首領血條和提示框。可能誤認，可拖曳停止。
+重算 897 組缺口，256 組符合普通、稀有和首領模型，641 組未過。手動彗星要先移出觸發組，不代表免操作。本版需手動按 Ctrl+Alt+F7，辨識以畫面顏色與位置推測血球、魔力球、小地圖、任務、面板、首領血條和提示框。可能誤認，可拖曳停止。
 
 ## 前版非召喚輸出與畫面避讓
 
